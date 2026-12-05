@@ -929,6 +929,24 @@
     },
     {
       "type": "bitmap",
+      "file": "cnk.book:icon/item/bundle.png",
+      "ascent": 15,
+      "height": 16,
+      "chars": [
+        "\uc226"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cnk.book:icon/item/milk_bucket.png",
+      "ascent": 15,
+      "height": 16,
+      "chars": [
+        "\uc227"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "cnk.book:icon/item/blank.png",
       "ascent": 15,
       "height": 16,
@@ -1982,7 +2000,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/spring_salad.png",
+      "file": "cnk.book:icon/item/specialty_cake.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -1991,7 +2009,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/steak_and_ale_pie.png",
+      "file": "cnk.book:icon/item/spring_salad.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2000,7 +2018,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/stew.png",
+      "file": "cnk.book:icon/item/steak_and_ale_pie.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2009,7 +2027,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/stock.png",
+      "file": "cnk.book:icon/item/stew.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2018,7 +2036,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/stone_soup.png",
+      "file": "cnk.book:icon/item/stock.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2027,7 +2045,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/stuffed_pumpkin.png",
+      "file": "cnk.book:icon/item/stone_soup.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2036,7 +2054,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/surf_n_turf.png",
+      "file": "cnk.book:icon/item/stuffed_pumpkin.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2045,7 +2063,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/sushi.png",
+      "file": "cnk.book:icon/item/surf_n_turf.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2054,7 +2072,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/taco.png",
+      "file": "cnk.book:icon/item/sushi.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2063,7 +2081,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/tea.png",
+      "file": "cnk.book:icon/item/taco.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2072,7 +2090,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/thankful_meal.png",
+      "file": "cnk.book:icon/item/tea.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2081,7 +2099,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/tiramisu.png",
+      "file": "cnk.book:icon/item/thankful_meal.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2090,7 +2108,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/tomato_soup.png",
+      "file": "cnk.book:icon/item/tiramisu.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2099,7 +2117,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/tortilla.png",
+      "file": "cnk.book:icon/item/tomato_soup.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2108,7 +2126,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/tortilla_chips.png",
+      "file": "cnk.book:icon/item/tortilla.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2117,7 +2135,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/trail_mix.png",
+      "file": "cnk.book:icon/item/tortilla_chips.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2126,7 +2144,7 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/vegetable_soup.png",
+      "file": "cnk.book:icon/item/trail_mix.png",
       "ascent": 15,
       "height": 16,
       "chars": [
@@ -2135,11 +2153,20 @@
     },
     {
       "type": "bitmap",
-      "file": "cnk.book:icon/item/worldly_cupcake.png",
+      "file": "cnk.book:icon/item/vegetable_soup.png",
       "ascent": 15,
       "height": 16,
       "chars": [
         "\ud086"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cnk.book:icon/item/worldly_cupcake.png",
+      "ascent": 15,
+      "height": 16,
+      "chars": [
+        "\ud087"
       ]
     }
   ]
